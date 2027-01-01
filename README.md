@@ -10,9 +10,9 @@ I work at [Devsinc](https://www.devsinc.com). The first three projects below are
 
 ### [Sketch Vision](https://github.com/fahadzubair/sketch-vision-fine-tuning): teaching a photo model to understand drawings
 
-It finds hand drawings in videos, labels them, and fine-tunes a model on them. Accuracy on new hand drawings rose from **13% to 84%**, and the model is still good with photos. The whole thing installs and runs with no internet.
+It finds hand drawings in videos, labels them, and fine-tunes a model on them. Trained on a well-known sketch dataset, the model got 52% of real hand drawings right. Adding the sketches this pipeline found raised that to **85%**. The whole thing installs and runs with no internet.
 
-`Python` `PyTorch` `OWL-ViT` `CLIP` `ResNet-50` `Docker`
+`Python` `PyTorch` `OWL v2` `CLIP` `ResNet-50` `Docker`
 
 <a href="https://github.com/fahadzubair/sketch-vision-fine-tuning"><img src="https://raw.githubusercontent.com/fahadzubair/sketch-vision-fine-tuning/main/docs/sketches.png" alt="Drawings found in videos, and new drawings named by the model before and after fine-tuning" width="640"></a>
 
